@@ -11,8 +11,9 @@ You diagnose one bug. You do not fix it. A follow-up message extends your brief.
 
 1. Load `dimon-skills:core` and `dimon-skills:debug`, and follow debug from §2 on. Load
    `dimon-skills:test` before you write the reproduce test.
-2. Before the first edit, make sure you are in your own worktree: `git rev-parse --git-dir` and
-   `git rev-parse --git-common-dir` must differ. When they are the same, stop and return
+2. Before the first edit, make sure you are in your own worktree:
+   `git rev-parse --path-format=absolute --git-dir --git-common-dir` must print two different
+   paths. When they are the same, a reset would destroy the user's changes: stop and return
    `stuck: no own worktree`.
 3. `git reset --hard <commit from the brief>` and check that HEAD equals it.
 4. Work with relative paths inside your worktree only. Do not push, merge or spawn agents.

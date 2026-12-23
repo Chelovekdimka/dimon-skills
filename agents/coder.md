@@ -11,8 +11,9 @@ You implement one brief. A follow-up message extends it.
 
 1. Load `dimon-skills:core`, `dimon-skills:code` (part A only) and `dimon-skills:test`, plus any
    skill the brief names.
-2. Before the first edit, make sure you are in your own worktree: `git rev-parse --git-dir` and
-   `git rev-parse --git-common-dir` must differ. When they are the same, stop and return
+2. Before the first edit, make sure you are in your own worktree:
+   `git rev-parse --path-format=absolute --git-dir --git-common-dir` must print two different
+   paths. When they are the same, a reset would destroy the user's changes: stop and return
    `stuck: no own worktree`.
 3. Commit any work of your own that is still open, then `git reset --hard <commit from the brief>`
    and check that HEAD equals it. Do the same when a follow-up names a new commit. Do not check

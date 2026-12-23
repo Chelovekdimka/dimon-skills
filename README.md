@@ -8,11 +8,11 @@
 В Claude Code, из GitHub:
 
 ```
-/plugin marketplace add <логин>/dimon-skills
+/plugin marketplace add Chelovekdimka/dimon-skills
 /plugin install dimon-skills@dimon-skills
 ```
 
-Из локальной папки вместо `<логин>/dimon-skills` укажите путь к ней. После установки начните новую
+Из локальной папки вместо `Chelovekdimka/dimon-skills` укажите путь к ней. После установки начните новую
 сессию: базовые правила добавляются при её старте.
 
 ## Скилы

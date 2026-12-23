@@ -3,43 +3,49 @@ name: write
 description: Writes and edits prose - README, docs, articles, letters, posts, PR and release text - without invented facts or machine-sounding phrases, and checks existing text for them. Use for "write a README", "draft a post", "edit this text", "make it sound human", "check this for AI tells", in any language.
 ---
 
+The key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY follow RFC 2119.
+A list under a rule takes that rule's word.
+
 # write
 
 ## 1. Before you write
 
-- Know the reader, the goal, the length and the place it will be published. Ask only for what you
-  cannot infer.
-- Collect the facts first: the repo, the user's notes, `research`. A missing fact becomes
-  `TODO: <what is missing>`, never a guess.
-- Match the user's sample or the project's existing docs. Write in the language of the text, with
-  its own natural phrasing, not a translation.
-- A long text, or docs for several files, goes to `dimon-skills:writer` with the facts, the reader
-  and the files. Short text you write yourself.
+- MUST know the reader, the goal, the length and the place it will be published. MUST ask only for
+  what you cannot infer.
+- MUST collect the facts first: the repo, the user's notes, `research`. A missing fact MUST become
+  `TODO: <what is missing>` and MUST NOT be guessed.
+- SHOULD match the user's sample or the project's existing docs. MUST write in the language of the
+  text, with its own natural phrasing, not a translation.
+- A long text, or docs for several files, SHOULD go to `dimon-skills:writer` with the facts, the
+  reader and the files. Short text you MAY write yourself.
 
 ## 2. How to write
 
-- Put the point first. One idea per paragraph. Cut every sentence that the reader would not miss.
-- Say what a thing does, with a concrete example, instead of how good it is.
-- Use lists for steps and for parallel items only. Use headings that say what the section holds.
-- In docs, each command and path is checked against the repo.
+- MUST put the point first. SHOULD keep one idea per paragraph. SHOULD cut every sentence that the
+  reader would not miss.
+- SHOULD say what a thing does, with a concrete example, instead of how good it is.
+- SHOULD use lists for steps and for parallel items only. A heading MUST say what the section holds.
+- In docs, MUST check each command and path against the repo.
 
 ## 3. Check pass
 
-Read the finished text once for these marks. A mark that is the right word in its place stays.
+MUST read the finished text once for these marks. A mark that is the right word in its place MAY
+stay.
 
-- **Always fix**: a number, name, quote or result with no source; "experts say" with no name;
-  chatbot lines ("Great question", "Hope this helps"); leftover placeholders; praise for routine
-  work.
-- **Usually fix**: "not X but Y" and its other forms; stacked hedges; words such as "truly",
-  "robust", "seamless", "it is worth noting"; openers and closers that state no fact; a sentence
-  that would be just as true of any other project; bold in every paragraph.
-- **Look at**: a last line that repeats the text; lists of three where the facts are two or four.
-- The same marks exist in every language. In Russian: «не просто X, а Y», «стоит отметить»,
+- MUST fix: a number, name, quote or result with no source; "experts say" with no name; chatbot
+  lines ("Great question", "Hope this helps"); leftover placeholders; praise for routine work. An
+  open `TODO:` is not a leftover placeholder.
+- SHOULD fix: "not X but Y" and its other forms; stacked hedges; words such as "truly", "robust",
+  "seamless", "it is worth noting"; openers and closers that state no fact; a sentence that would be
+  just as true of any other project; bold in every paragraph.
+- SHOULD look at: a last line that repeats the text; lists of three where the facts are two or four.
+- MUST look for the same marks in every language. In Russian: «не просто X, а Y», «стоит отметить»,
   «в современном мире», «является» where a verb works, chains of nouns.
 
 ## 4. Editing someone's text
 
-- Cut and sharpen only. Add no fact, number, name, opinion or first person that the source lacks.
-- Leave quotes, code and commands as they are. Keep the author's voice.
-- "Check this" gives a list of marks with their places and changes nothing. "Edit this" gives the
-  new text, and names any change of meaning.
+- MUST only cut and sharpen. MUST NOT add a fact, number, name, opinion or first person that the
+  source lacks.
+- MUST leave quotes, code and commands as they are. MUST keep the author's voice.
+- On "check this", MUST list the marks with their places and MUST NOT change the text. On "edit
+  this", MUST give the new text and name any change of meaning.

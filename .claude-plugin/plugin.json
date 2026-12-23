@@ -1,7 +1,7 @@
 {
   "name": "dimon-skills",
-  "version": "0.2.0",
-  "description": "Personal skills for Claude Code: plan, code with strict TDD, debug, review, audit, research, ui, write and retro, with five agents and a short set of always-on rules.",
+  "version": "0.3.0",
+  "description": "Personal skills for Claude Code: plan, code with strict TDD, delegate, debug, review, audit, research, ui, write and retro, with five agents and a short set of always-on rules.",
   "author": { "name": "Dmytro" },
   "license": "MIT"
 }

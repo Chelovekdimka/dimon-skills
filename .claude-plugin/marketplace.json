@@ -6,7 +6,7 @@
     {
       "name": "dimon-skills",
       "source": "./",
-      "description": "Plan, code with strict TDD, debug, review, audit, research, ui, write and retro, with five agents and a short set of always-on rules."
+      "description": "Plan, code with strict TDD, delegate, debug, review, audit, research, ui, write and retro, with five agents and a short set of always-on rules."
     }
   ]
 }

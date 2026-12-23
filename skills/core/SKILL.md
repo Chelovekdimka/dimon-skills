@@ -45,7 +45,8 @@ A list under a rule takes that rule's word.
   - review of a change: `review`; whole repo, or a plugin before install: `audit`
   - a fact, a version, a comparison: `research`; docs and other prose: `write`
 - MUST NOT start `plan` unless the user asks for a plan. MUST NOT start `retro` yourself.
-- MUST run an agent on the model its card sets, and MUST ask before you use a more expensive tier.
+- MUST load `delegate` before you spawn an agent. It sets the brief, the model and the effort.
+- MUST NOT run anything on Fable without the user's yes.
 
 ## Subagents
 

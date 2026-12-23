@@ -91,27 +91,18 @@ MUST take the first option that fully works:
 
 ## 8. Items
 
-Items that need each other, or touch the same file, MUST run one after another. Others MAY run at
-once. For each item:
+MUST load `delegate` before the first spawn. It sets the briefs, the merge, the models and the
+retries. Items that need each other, or touch the same file, MUST run one after another. Others MAY
+run at once. For each item:
 
-1. **Brief**: MUST give a coder the item and its done criterion, or the plan path and requirement
-   ids; the commit to start from; the files and rules that matter; the check commands; the skills
-   to load besides its own (`ui` for a visible surface). MUST name a gap and MUST NOT hide it.
-2. **Merge**: MUST merge its branch into the task branch. On a conflict, MUST abort the merge and
-   send the coder the new tip to redo its change on. After a merge that is not a fast-forward,
-   MUST run the checks.
-3. **Review**: MUST spawn `dimon-skills:reviewer` with the commit range, the requirement, and the
-   check results. MUST NOT tell it what to ignore.
-4. **Fix**: MUST send each Must fix to the same coder, or to a fresh one with the finding when it
-   cannot be reached. The reviewer MUST then check the fix. When a finding is still open after two
-   rounds, MUST ask the user.
-5. **Close**: MUST collect Should fix and Nice to have for the end. MUST remove the coder's
-   worktree once its work is merged and clean: `git worktree unlock <path>`, then
-   `git worktree remove <path>`.
+1. **Brief** a coder and **merge** its result: MUST follow `delegate` §1 and §2.
+2. **Review**: MUST spawn `dimon-skills:reviewer` on the merged range.
+3. **Fix**: MUST send each Must fix back as a follow-up (`delegate` §2). The reviewer MUST then check
+   the fix. When a finding is still open after two rounds, MUST ask the user.
+4. **Close**: MUST collect Should fix and Nice to have for the end, and MUST remove the coder's
+   worktree (`delegate` §1).
 
-When a coder returns `stuck:`, a question MUST go to the user, and `cause unknown` MUST go to
-`debug`. Anything else MUST get one fresh coder with what was learned; when that fails too, MUST ask
-the user.
+A `stuck:` report MUST go through `delegate` §6.
 
 ## 9. Finish
 

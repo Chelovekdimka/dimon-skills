@@ -1,0 +1,12 @@
+{
+  "name": "dimon-skills",
+  "description": "Dmytro's personal Claude Code skills.",
+  "owner": { "name": "Dmytro" },
+  "plugins": [
+    {
+      "name": "dimon-skills",
+      "source": "./",
+      "description": "Plan, code with strict TDD, debug, review, audit, research, ui, write and retro, with five agents and a short set of always-on rules."
+    }
+  ]
+}
